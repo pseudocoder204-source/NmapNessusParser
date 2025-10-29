@@ -1,0 +1,15 @@
+{%extends 'base.html'%}
+{%block body%}
+    <div>
+        <form method="POST">
+            <h2>Timing</h2>
+            <input type="radio" name="stealth" value="T1" checked>Very Slow (most stealthy)<br>
+            <input type="radio" name="stealth" value="T2" checked>Slow (more stealthy)<br>
+            <input type="radio" name="stealth" value="T3" checked>Medium (stealthy)<br>
+            <input type="radio" name="stealth" value="T4" checked>Fast (less stealthy)<br>
+            <input type="radio" name="stealth" value="T5" checked>Very Fast (least stealthy)<br>
+            <input type="hidden" name="sub_btn" value="1">
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+{%endblock%}

@@ -1,0 +1,14 @@
+# Python files
+__pycache__/
+*.pyc
+
+# Virtual environment directory (essential for Flask projects!)
+venv/
+env/
+.env
+
+# Database files (if you use a local SQLite DB)
+*.db
+
+# Operating System files
+.DS_Store

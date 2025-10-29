@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{%block head%}
+<title>Nmap Nikto Parser</title>
+{%endblock%}
+
+{% block body %}
+    <div>
+        <h1>Welcome to Nmap Nikto Parser</h1>
+        <form method="POST" action="/">
+            <input type="hidden" name="nmap_btn" value="1">
+            <button type="submit">NMAP</button>
+        </form>
+        <form method="POST" action="/">
+            <input type="hidden" name="nikto_btn" value="1">
+            <button type="submit">NIKTO</button> 
+        </form>
+    </div>
+{% endblock %}

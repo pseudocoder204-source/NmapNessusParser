@@ -1,0 +1,34 @@
+{%extends 'base.html'%}
+{%block body%}
+<div>
+    
+    <form method="POST">
+        
+
+        <h2>Timing</h2>
+        <input type="radio" name="timing" value="T1" checked>T1<br>
+        <input type="radio" name="timing" value="T2" checked>T2<br>
+        <input type="radio" name="timing" value="T3" checked>T3<br>
+        <input type="radio" name="timing" value="T4" checked>T4<br>
+        <input type="radio" name="timing" value="T5" checked>T5<br>
+
+        <h2>NSE Script Argument</h2>
+        <input type="radio" name="nse_arg" value="default" checked>default<br>
+        <input type="radio" name="nse_arg" value="vuln" checked>vuln<br>
+        <input type="radio" name="nse_arg" value="auth" checked>auth<br>
+        <input type="radio" name="nse_arg" value="broadcast" checked>broadcast<br>
+        <input type="radio" name="nse_arg" value="brute" checked>brute<br>
+        <input type="radio" name="nse_arg" value="discovery" checked>discovery<br>
+        <input type="radio" name="nse_arg" value="dos" checked>dos<br>
+        <input type="radio" name="nse_arg" value="exploit" checked>exploit<br>
+        <input type="radio" name="nse_arg" value="external" checked>external<br>
+        <input type="radio" name="nse_arg" value="intrusive" checked>intrusive<br>
+        <input type="radio" name="nse_arg" value="malware" checked>malware<br>
+        <input type="radio" name="nse_arg" value="safe" checked>safe<br>
+
+        <input type="hidden" name="sub_btn" value="1">
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+{%endblock%}

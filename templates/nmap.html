@@ -1,0 +1,32 @@
+{%extends 'base.html'%}
+{%block body%}
+<div>
+    <h1>Active Devices on Network</h1>
+    {%if nmap_output%}
+        <table>
+            <thead>
+                <tr>
+                    <th>IP Address</th>
+                    <th>Device Name</th>
+                    <th>MAC Address</th>
+                    <th>Latency</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {%for item in nmap_output%}
+                    <tr>
+                        <td>{{item[0]}}</td>
+                        <td>{{item[1]}}</td>
+                        <td>{{item[2]}}</td>
+                        <td>{{item[3]}}</td>
+                        <td>
+                            <a href="/scanports/{{item[0]}}">Find Ports</a>
+                        </td>
+                    </tr>
+                {%endfor%}
+            </tbody>
+        </table>
+    {%endif%}
+</div>
+{%endblock%}

@@ -1,0 +1,32 @@
+{%extends 'base.html'%}
+{%block body%}
+<div>
+    <h1>Ports found in {{ip_address}}</h1>
+    {%if ports%}
+        <table>
+            <thead>
+                <tr>
+                    <th>Port #</th>
+                    <th>Protocol</th>
+                    <th>State</th>
+                    <th>Service</th>
+                </tr>
+            </thead>
+            <tbody>
+                {%for x in ports%}
+                    <tr>
+                        <td>{{x[0]}}</td>
+                        <td>{{x[1]}}</td>
+                        <td>{{x[2]}}</td>
+                        <td>{{x[3]}}</td>
+                        <td>
+                            <a href="{{ip_address}}/form/{{x[0]}}"> Find Vulnerabilities</a>
+                        </td>
+                    </tr>
+                {%endfor%}
+            </tbody>
+        </table>
+    {%endif%}
+</div>
+
+{%endblock%}
